@@ -1,0 +1,38 @@
+.btn {
+  background-color: darkblue;
+  color: white;
+  padding: 12px 24px;
+  border: none;
+  border-radius: 5px;
+  font-size: 16px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background-color: rgb(163, 30, 224);
+}
+
+#banner-container {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+  /* text-align: center; */
+  /* border: 2px solid rebeccapurple;
+  border-radius: 20px; */
+  padding: 20px;
+}
+.banner-content {
+  flex: 2;
+}
+.banner-content p {
+  font-size: 20px;
+  font-weight: 500;
+}
+.banner-image {
+  flex: 1;
+}
+.banner-image img {
+  width: 100%;
+  border-radius: 20px;
+}
